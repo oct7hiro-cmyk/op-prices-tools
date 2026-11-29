@@ -1,15 +1,15 @@
 {
  "OP17": {
   "file": "img/box/op17.webp",
-  "src": "https://thumbnail.image.rakuten.co.jp/@0_mall/premiumgarage/cabinet/13340078/imgrc0120457151.jpg?_ex=400x400",
-  "score": 1.45,
-  "updatedAt": "2026-11-28"
+  "src": "https://item-shopping.c.yimg.jp/i/l/shop998_op17b",
+  "score": 1.46,
+  "updatedAt": "2026-11-29"
  },
  "OP16": {
   "file": "img/box/op16.webp",
   "src": "https://thumbnail.image.rakuten.co.jp/@0_mall/keitai-god/cabinet/06339609/10970887/imgrc0103622602.jpg?_ex=400x400",
   "score": 1.47,
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
  },
  "EB04": {
   "file": "img/box/eb04.webp",
@@ -38,7 +38,7 @@
   "file": "img/box/op11.webp",
   "src": "https://thumbnail.image.rakuten.co.jp/@0_mall/toys-online/cabinet/products/13787670/op11a.jpg?_ex=400x400",
   "score": 1.48,
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-11-29"
  },
  "EB02": {
   "file": "img/box/eb02.webp",
@@ -80,7 +80,7 @@
   "file": "img/box/eb01.webp",
   "src": "https://thumbnail.image.rakuten.co.jp/@0_mall/bii-dama/cabinet/image0061/52009711_1.jpg?_ex=400x400",
   "score": 1.46,
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-11-29"
  },
  "OP06": {
   "file": "img/box/op06.webp",
@@ -137,6 +137,6 @@
   "file": "img/box/eb05.webp",
   "src": "https://thumbnail.image.rakuten.co.jp/@0_mall/lcs-live/cabinet/living/08198794/4582770059229.jpg?_ex=400x400",
   "score": 1.46,
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
  }
 }
