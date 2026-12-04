@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sets": {
   "EB05": {
    "updatedAt": "2026-12-04",
    "box": "https://item-shopping.c.yimg.jp/i/l/evalue-omochayasan_4582770059229",
-   "ev": 9401,
+   "ev": 9370,
    "pre": 11850,
    "priced": 66,
    "estimated": 1,
@@ -13,7 +13,7 @@
   "OP17": {
    "updatedAt": "2026-12-04",
    "box": "https://item-shopping.c.yimg.jp/i/l/suruga-ya_630029643001",
-   "ev": 12823,
+   "ev": 12782,
    "pre": 9200,
    "priced": 88,
    "estimated": 1,
@@ -22,8 +22,8 @@
   "OP16": {
    "updatedAt": "2026-12-04",
    "box": "https://item-shopping.c.yimg.jp/i/l/okadoys_1123tcop16",
-   "ev": 6200,
-   "pre": 10680,
+   "ev": 6109,
+   "pre": 10599,
    "priced": 74,
    "estimated": 0,
    "total": 74
@@ -76,10 +76,10 @@
   "PRB02": {
    "updatedAt": "2026-12-04",
    "box": "https://item-shopping.c.yimg.jp/i/l/hrco_prb-02",
-   "ev": 4286,
+   "ev": 4336,
    "pre": 11800,
    "priced": 226,
-   "estimated": 7,
+   "estimated": 8,
    "total": 226
   },
   "OP12": {
@@ -139,7 +139,7 @@
   "OP08": {
    "updatedAt": "2026-12-04",
    "box": "https://item-shopping.c.yimg.jp/i/l/ookinidesu_h20240525-6732okd9850yu965",
-   "ev": 3111,
+   "ev": 3161,
    "pre": 13500,
    "priced": 69,
    "estimated": 0,
@@ -201,9 +201,9 @@
   },
   "OP02": {
    "updatedAt": "2026-12-04",
-   "box": "https://thumbnail.image.rakuten.co.jp/@0_mall/speedwagon/cabinet/toy/imgrc0122320287.jpg?_ex=400x400",
-   "ev": 2415,
-   "pre": 30800,
+   "box": "https://item-shopping.c.yimg.jp/i/l/speedwagon_10008345",
+   "ev": 2416,
+   "pre": 30799,
    "priced": 65,
    "estimated": 0,
    "total": 71
