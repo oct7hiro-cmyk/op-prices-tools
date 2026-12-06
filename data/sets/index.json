@@ -1,6 +1,15 @@
 {
  "updated": "2026-12-06",
  "sets": {
+  "OP18": {
+   "updatedAt": "2026-12-06",
+   "box": "https://item-shopping.c.yimg.jp/i/l/htw_opcg-jp-067194-bp",
+   "ev": 6329,
+   "pre": 7960,
+   "priced": 78,
+   "estimated": 1,
+   "total": 78
+  },
   "EB05": {
    "updatedAt": "2026-12-06",
    "box": "https://item-shopping.c.yimg.jp/i/l/evalue-omochayasan_4582770059229",
