@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "sets": {
   "OP18": {
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "box": "https://item-shopping.c.yimg.jp/i/l/htw_opcg-jp-067194-bp",
-   "ev": 6103,
+   "ev": 6059,
    "pre": 7800,
    "priced": 78,
    "estimated": 1,
    "total": 78
   },
   "EB05": {
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "box": "https://item-shopping.c.yimg.jp/i/l/evalue-omochayasan_4582770059229",
-   "ev": 9129,
-   "pre": 10130,
+   "ev": 9156,
+   "pre": 10043,
    "priced": 66,
    "estimated": 1,
    "total": 77
   },
   "OP17": {
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-09",
    "box": "https://item-shopping.c.yimg.jp/i/l/suruga-ya_630029643001",
-   "ev": 12631,
+   "ev": 12659,
    "pre": 9660,
    "priced": 88,
    "estimated": 1,
@@ -56,10 +56,10 @@
    "total": 55
   },
   "OP14": {
-   "updatedAt": "2026-12-01",
+   "updatedAt": "2026-12-09",
    "box": "https://item-shopping.c.yimg.jp/i/l/picopicoshop2_4582769922978",
-   "ev": 6190,
-   "pre": 9999,
+   "ev": 6773,
+   "pre": 10500,
    "priced": 74,
    "estimated": 0,
    "total": 74
@@ -119,10 +119,10 @@
    "total": 75
   },
   "OP10": {
-   "updatedAt": "2026-12-01",
+   "updatedAt": "2026-12-09",
    "box": "https://item-shopping.c.yimg.jp/i/l/shop998_op10b",
-   "ev": 2937,
-   "pre": 13800,
+   "ev": 2727,
+   "pre": 12000,
    "priced": 69,
    "estimated": 0,
    "total": 69
@@ -182,12 +182,12 @@
    "total": 69
   },
   "OP05": {
-   "updatedAt": "2026-12-01",
-   "box": "https://item-shopping.c.yimg.jp/i/l/noahshoping_4570118002174",
-   "ev": 3018,
+   "updatedAt": "2026-12-09",
+   "box": "https://item-shopping.c.yimg.jp/i/l/speedwagon_10011344",
+   "ev": 3093,
    "pre": 59800,
    "priced": 73,
-   "estimated": 1,
+   "estimated": 0,
    "total": 73
   },
   "OP04": {
