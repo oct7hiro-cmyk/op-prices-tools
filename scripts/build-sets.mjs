@@ -9,7 +9,7 @@ const raw = JSON.parse(await readFile('data/raw/cardlists.json', 'utf8'));
 const files = (await readdir('sets/research')).filter((f) => f.endsWith('.json'));
 
 const LABEL = { R: 'R', SR: 'SR', SEC: 'SEC', PAR: 'パラレル', SECP: 'SECパラレル', LPAR: 'リーダーパラレル', SP: 'SP',
-  CP: 'コミパラ', LSP: 'リーダースーパーパラレル', TOP: '超レア', TR: 'トレジャーレア', FOIL: 'フォイル', FA: 'フルアート', OTHER: '特別パラレル' };
+  CP: 'コミパラ', LSP: 'リーダースーパーパラレル', TOP: '超レア', TR: 'トレジャーレア', FOIL: 'フォイル', FA: 'フルアート', OTHER: '特別パラレル', HP: '箔押しパラレル' };
 // 個別の呼び名(分かっているもの)
 const NAME_OVERRIDE = { 'OP17-118_p2': '海賊団SP', 'EB04-061_p3': '海賊団SP',
   // 3周年記念SP(金・銀)。海賊団SPと同じ最上位の扱い
