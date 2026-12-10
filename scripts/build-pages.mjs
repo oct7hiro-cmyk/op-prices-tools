@@ -10,7 +10,7 @@ const SITE = 'ワンピースカード 開封シミュレーター';
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
 const yen = (v) => '¥' + Math.round(v).toLocaleString('ja-JP');
-const LBL = { R: 'R', SR: 'SR', SEC: 'SEC', PAR: 'パラレル', SECP: 'SECパラレル', LPAR: 'リーダーパラレル', SP: 'SP', CP: 'コミパラ', LSP: 'リーダースーパーパラレル', TOP: '超レア', TR: 'トレジャーレア', FOIL: 'フォイル', FA: 'フルアート', OTHER: '特別パラレル' };
+const LBL = { R: 'R', SR: 'SR', SEC: 'SEC', PAR: 'パラレル', SECP: 'SECパラレル', LPAR: 'リーダーパラレル', SP: 'SP', CP: 'コミパラ', LSP: 'リーダースーパーパラレル', TOP: '超レア', TR: 'トレジャーレア', FOIL: 'フォイル', FA: 'フルアート', OTHER: '特別パラレル', HP: '箔押しパラレル' };
 
 const tpl = await readFile('index.html', 'utf8');
 const index = JSON.parse(await readFile('sets/index.json', 'utf8'));
