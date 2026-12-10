@@ -7,7 +7,7 @@ import { existsSync } from 'node:fs';
 const NOIMG = /no[_-]?(photo|image|img)|now[_-]?printing/i;
 const HI_CATS = new Set(['TOP', 'CP', 'LSP', 'TR']);
 const LBL = { R: 'R', SR: 'SR', SEC: 'SEC', PAR: 'パラレル', SECP: 'SECパラレル', LPAR: 'リーダーパラレル', SP: 'SP', CP: 'コミパラ',
-  LSP: 'リーダースーパーパラレル', TOP: '超レア', TR: 'トレジャーレア', FOIL: 'フォイル', FA: 'フルアート', OTHER: '特別パラレル' };
+  LSP: 'リーダースーパーパラレル', TOP: '超レア', TR: 'トレジャーレア', FOIL: 'フォイル', FA: 'フルアート', OTHER: '特別パラレル', HP: '箔押しパラレル' };
 const index = JSON.parse(await readFile('sets/index.json', 'utf8'));
 
 // 前日(最新より前の一番新しい日)の参考価格。超高額カードは ref(中央値)、それ以外は min(最安値)。出品3件未満の日は min
