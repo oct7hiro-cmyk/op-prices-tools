@@ -5,7 +5,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 
-const DIV = { TOP: 'top', CP: 'top', LSP: 'top', SP: 'par', TR: 'top', PAR: 'par', SECP: 'par', LPAR: 'par', FA: 'par', OTHER: 'par', R: 'base', SR: 'base', SEC: 'base' };
+const DIV = { TOP: 'top', CP: 'top', LSP: 'top', SP: 'par', TR: 'top', PAR: 'par', SECP: 'par', LPAR: 'par', FA: 'par', OTHER: 'par', HP: 'par', R: 'base', SR: 'base', SEC: 'base' };
 const MIN_UP = { top: 1000, par: 300, base: 100 }; // 値上がり・値下がりとして載せる最低の変動幅(円)
 const MIN_PRICE = { top: 10000, par: 1000, base: 500 }; // 値上がり・値下がりに載せる最低価格(低額カードが率で上位を占めないように。値下がりは下がる前の価格)
 const N = 50;
