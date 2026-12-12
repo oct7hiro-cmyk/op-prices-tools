@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "sets": {
   "OP18": {
-   "updatedAt": "2026-12-11",
+   "updatedAt": "2026-12-12",
    "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13922237000",
-   "ev": 5821,
+   "ev": 5822,
    "pre": 7970,
    "priced": 78,
    "estimated": 1,
    "total": 78
   },
   "EB05": {
-   "updatedAt": "2026-12-11",
+   "updatedAt": "2026-12-12",
    "box": "https://item-shopping.c.yimg.jp/i/l/evalue-omochayasan_4582770059229",
-   "ev": 9305,
+   "ev": 9335,
    "pre": 9800,
    "priced": 66,
    "estimated": 1,
    "total": 77
   },
   "OP17": {
-   "updatedAt": "2026-12-11",
+   "updatedAt": "2026-12-12",
    "box": "https://item-shopping.c.yimg.jp/i/l/suruga-ya_630029643001",
-   "ev": 12543,
+   "ev": 12565,
    "pre": 9800,
    "priced": 88,
    "estimated": 1,
@@ -83,12 +83,12 @@
    "total": 93
   },
   "PRB02": {
-   "updatedAt": "2026-12-04",
+   "updatedAt": "2026-12-12",
    "box": "https://item-shopping.c.yimg.jp/i/l/hrco_prb-02",
-   "ev": 4336,
-   "pre": 11800,
+   "ev": 4377,
+   "pre": 11500,
    "priced": 226,
-   "estimated": 8,
+   "estimated": 7,
    "total": 226
   },
   "OP12": {
@@ -146,10 +146,10 @@
    "total": 266
   },
   "OP08": {
-   "updatedAt": "2026-12-04",
-   "box": "https://item-shopping.c.yimg.jp/i/l/ookinidesu_h20240525-6732okd9850yu965",
-   "ev": 3161,
-   "pre": 13500,
+   "updatedAt": "2026-12-12",
+   "box": "https://thumbnail.image.rakuten.co.jp/@0_mall/kingshop/cabinet/compass1716529583.jpg?_ex=400x400",
+   "ev": 3225,
+   "pre": 13894,
    "priced": 69,
    "estimated": 0,
    "total": 69
@@ -209,9 +209,9 @@
    "total": 69
   },
   "OP02": {
-   "updatedAt": "2026-12-04",
+   "updatedAt": "2026-12-12",
    "box": "https://item-shopping.c.yimg.jp/i/l/speedwagon_10008345",
-   "ev": 2416,
+   "ev": 2444,
    "pre": 30799,
    "priced": 65,
    "estimated": 0,
