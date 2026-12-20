@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sets": {
   "OP18": {
-   "updatedAt": "2026-12-19",
+   "updatedAt": "2026-12-20",
    "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13922237000",
-   "ev": 5623,
-   "pre": 7480,
+   "ev": 6035,
+   "pre": 7260,
    "priced": 78,
    "estimated": 1,
    "total": 78
   },
   "EB05": {
-   "updatedAt": "2026-12-19",
-   "box": "https://item-shopping.c.yimg.jp/i/l/otakarainage_eb-05",
-   "ev": 8971,
-   "pre": 8800,
+   "updatedAt": "2026-12-20",
+   "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13922090000",
+   "ev": 9010,
+   "pre": 8780,
    "priced": 66,
    "estimated": 1,
    "total": 77
   },
   "OP17": {
-   "updatedAt": "2026-12-19",
+   "updatedAt": "2026-12-20",
    "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13921805000",
-   "ev": 12377,
-   "pre": 9880,
+   "ev": 12451,
+   "pre": 9780,
    "priced": 88,
    "estimated": 1,
    "total": 88
   },
   "OP16": {
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-20",
    "box": "https://item-shopping.c.yimg.jp/i/l/bbutton2000_op169999",
-   "ev": 6138,
-   "pre": 9599,
+   "ev": 6038,
+   "pre": 9209,
    "priced": 74,
    "estimated": 0,
    "total": 74
@@ -92,9 +92,9 @@
    "total": 226
   },
   "OP12": {
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-20",
    "box": "https://item-shopping.c.yimg.jp/i/l/shop998_op12b",
-   "ev": 6517,
+   "ev": 6484,
    "pre": 20000,
    "priced": 73,
    "estimated": 0,
@@ -155,9 +155,9 @@
    "total": 69
   },
   "OP07": {
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-20",
    "box": "https://item-shopping.c.yimg.jp/i/l/panda-mobile_onepiece-op07-n",
-   "ev": 4860,
+   "ev": 4804,
    "pre": 17800,
    "priced": 69,
    "estimated": 0,
@@ -218,9 +218,9 @@
    "total": 71
   },
   "OP01": {
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-20",
    "box": "https://item-shopping.c.yimg.jp/i/l/suruga-ya_630022087001",
-   "ev": 3554,
+   "ev": 3735,
    "pre": 43450,
    "priced": 65,
    "estimated": 0,
