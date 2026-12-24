@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sets": {
   "OP18": {
-   "updatedAt": "2026-12-23",
+   "updatedAt": "2026-12-24",
    "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13922237000",
-   "ev": 5962,
-   "pre": 7280,
+   "ev": 5912,
+   "pre": 6450,
    "priced": 78,
    "estimated": 1,
    "total": 78
   },
   "EB05": {
-   "updatedAt": "2026-12-23",
-   "box": "https://item-shopping.c.yimg.jp/i/l/otakarainage_eb-05",
-   "ev": 8796,
-   "pre": 9480,
+   "updatedAt": "2026-12-24",
+   "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13922090000",
+   "ev": 8748,
+   "pre": 9760,
    "priced": 66,
    "estimated": 1,
    "total": 77
   },
   "OP17": {
-   "updatedAt": "2026-12-23",
+   "updatedAt": "2026-12-24",
    "box": "https://item-shopping.c.yimg.jp/i/l/lns_4549660862963",
-   "ev": 12502,
+   "ev": 12425,
    "pre": 9800,
    "priced": 88,
    "estimated": 1,
@@ -65,9 +65,9 @@
    "total": 74
   },
   "EB03": {
-   "updatedAt": "2026-12-17",
+   "updatedAt": "2026-12-24",
    "box": "https://item-shopping.c.yimg.jp/i/l/hobbyhobby-shop_20251219-02",
-   "ev": 4934,
+   "ev": 4876,
    "pre": 17800,
    "priced": 60,
    "estimated": 0,
@@ -128,10 +128,10 @@
    "total": 69
   },
   "OP09": {
-   "updatedAt": "2026-12-17",
+   "updatedAt": "2026-12-24",
    "box": "https://item-shopping.c.yimg.jp/i/l/noahshoping_4570118259493",
-   "ev": 4998,
-   "pre": 19240,
+   "ev": 4646,
+   "pre": 19940,
    "priced": 77,
    "estimated": 0,
    "total": 77
@@ -191,9 +191,9 @@
    "total": 73
   },
   "OP04": {
-   "updatedAt": "2026-12-17",
+   "updatedAt": "2026-12-24",
    "box": "https://item-shopping.c.yimg.jp/i/l/bii-dama_52009078",
-   "ev": 3142,
+   "ev": 3148,
    "pre": 20800,
    "priced": 68,
    "estimated": 0,
