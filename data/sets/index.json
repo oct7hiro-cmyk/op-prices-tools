@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sets": {
   "OP18": {
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "box": "https://item-shopping.c.yimg.jp/i/l/lns_4582770067194",
    "ev": 5231,
    "pre": 7590,
@@ -11,19 +11,19 @@
    "total": 78
   },
   "EB05": {
-   "updatedAt": "2027-01-01",
-   "box": "https://item-shopping.c.yimg.jp/i/l/fashionichiba-sanki_19-eb-05-12289",
+   "updatedAt": "2027-01-02",
+   "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13922090000",
    "ev": 8703,
-   "pre": 9480,
+   "pre": 9760,
    "priced": 66,
    "estimated": 1,
    "total": 77
   },
   "OP17": {
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "box": "https://item-shopping.c.yimg.jp/i/l/mediaworld-plus_13921805000",
-   "ev": 12263,
-   "pre": 9880,
+   "ev": 12188,
+   "pre": 9800,
    "priced": 88,
    "estimated": 1,
    "total": 88
@@ -83,9 +83,9 @@
    "total": 93
   },
   "PRB02": {
-   "updatedAt": "2026-12-26",
-   "box": "https://item-shopping.c.yimg.jp/i/l/hrco_prb-02",
-   "ev": 4036,
+   "updatedAt": "2027-01-02",
+   "box": "https://thumbnail.image.rakuten.co.jp/@0_mall/hrco-r/cabinet/shouhin/08727476/prb-02_1.jpg?_ex=400x400",
+   "ev": 4051,
    "pre": 11000,
    "priced": 226,
    "estimated": 7,
@@ -146,10 +146,10 @@
    "total": 266
   },
   "OP08": {
-   "updatedAt": "2026-12-26",
-   "box": "https://thumbnail.image.rakuten.co.jp/@0_mall/kingshop/cabinet/compass1716529583.jpg?_ex=400x400",
-   "ev": 3062,
-   "pre": 13500,
+   "updatedAt": "2027-01-02",
+   "box": "https://item-shopping.c.yimg.jp/i/l/ookinidesu_h20240525-6732okd9850yu965",
+   "ev": 3075,
+   "pre": 12600,
    "priced": 69,
    "estimated": 0,
    "total": 69
@@ -209,10 +209,10 @@
    "total": 69
   },
   "OP02": {
-   "updatedAt": "2026-12-26",
+   "updatedAt": "2027-01-02",
    "box": "https://item-shopping.c.yimg.jp/i/l/speedwagon_10008345",
-   "ev": 2437,
-   "pre": 20200,
+   "ev": 2394,
+   "pre": 30799,
    "priced": 65,
    "estimated": 0,
    "total": 71
